@@ -58,7 +58,7 @@
 <img width="1051" height="533" alt="Screenshot 2026-11-30 200451" src="https://github.com/user-attachments/assets/8c3a9e39-600e-49bb-b580-8362451c61b9" />
 
 
-### Name: VINUTHA v
+### Name: VINUTHA V
 ### Register Number: 212225230306
 
 ## RESULT:
