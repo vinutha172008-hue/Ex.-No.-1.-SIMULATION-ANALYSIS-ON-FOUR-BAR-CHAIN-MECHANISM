@@ -53,10 +53,13 @@
 
 
 ## Output:
+<img width="1248" height="828" alt="Screenshot 2026-11-30 200422" src="https://github.com/user-attachments/assets/2304b453-5826-4835-bae4-27503b8b7f63" />
+
+<img width="1051" height="533" alt="Screenshot 2026-11-30 200451" src="https://github.com/user-attachments/assets/8c3a9e39-600e-49bb-b580-8362451c61b9" />
 
 
-### Name:
-### Register Number: 
+### Name: VINUTHA v
+### Register Number: 212225230306
 
 ## RESULT:
  ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
